@@ -1,17 +1,17 @@
 {
   "files": {
-    "main.css": "/static/css/main.1daa104a.css",
-    "main.js": "/static/js/main.42c4139e.js",
-    "static/media/Cage.webp": "/static/media/Cage.610355e24c3db8b99a8a.webp",
-    "static/media/Pallet.webp": "/static/media/Pallet.610355e24c3db8b99a8a.webp",
-    "static/media/UBoat.webp": "/static/media/UBoat.37dfaff51756e7288503.webp",
-    "static/media/Flat.webp": "/static/media/Flat.fa0475940169c726cd6b.webp",
-    "index.html": "/index.html",
-    "main.1daa104a.css.map": "/static/css/main.1daa104a.css.map",
-    "main.42c4139e.js.map": "/static/js/main.42c4139e.js.map"
+    "main.css": "/BlockBuilder/static/css/main.1daa104a.css",
+    "main.js": "/BlockBuilder/static/js/main.1264344f.js",
+    "static/media/Cage.webp": "/BlockBuilder/static/media/Cage.610355e24c3db8b99a8a.webp",
+    "static/media/Pallet.webp": "/BlockBuilder/static/media/Pallet.610355e24c3db8b99a8a.webp",
+    "static/media/UBoat.webp": "/BlockBuilder/static/media/UBoat.37dfaff51756e7288503.webp",
+    "static/media/Flat.webp": "/BlockBuilder/static/media/Flat.fa0475940169c726cd6b.webp",
+    "index.html": "/BlockBuilder/index.html",
+    "main.1daa104a.css.map": "/BlockBuilder/static/css/main.1daa104a.css.map",
+    "main.1264344f.js.map": "/BlockBuilder/static/js/main.1264344f.js.map"
   },
   "entrypoints": [
     "static/css/main.1daa104a.css",
-    "static/js/main.42c4139e.js"
+    "static/js/main.1264344f.js"
   ]
 }
